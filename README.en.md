@@ -113,4 +113,4 @@ Friendly, casual, humorous, and practical rather than lecture-like.
 
 ## License
 
-MIT
+Original content that the author has rights to license is available under **MIT + NO CLAUDE (MITNC-1.0)** ([LICENSE](LICENSE), `LicenseRef-MITNC-1.0`). This is a source-available license, not OSI-approved open source. Third-party materials, separately licensed components, and rights already granted under earlier versions retain their existing terms. See [LICENSE-SCOPE.md](LICENSE-SCOPE.md) for historical attribution and third-party scope.
